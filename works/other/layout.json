@@ -1,0 +1,99 @@
+{
+  "slug": "other",
+  "popupId": "116:8609",
+  "width": 1600,
+  "height": 2773,
+  "contentTop": 0,
+  "nodes": [
+    {
+      "id": "116:8689",
+      "x": 1,
+      "y": 263,
+      "w": 1600,
+      "h": 2185,
+      "src": "",
+      "name": "Rectangle 55",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "116:8677",
+      "x": 90,
+      "y": 336,
+      "w": 695,
+      "h": 391,
+      "src": "/works/other/other-icebreaker.webp",
+      "name": "破冰前行kv 1",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "116:8678",
+      "x": 816,
+      "y": 336,
+      "w": 695,
+      "h": 391,
+      "src": "/works/other/other-rights-2025.webp",
+      "name": "游戏权益保护日3.jpg 1",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "116:8679",
+      "x": 90,
+      "y": 783,
+      "w": 697,
+      "h": 392,
+      "src": "/works/other/other-rights-2022.webp",
+      "name": "游戏权益保护日0408（无logo） 1",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "116:8680",
+      "x": 816,
+      "y": 783,
+      "w": 695,
+      "h": 392,
+      "src": "/works/other/other-spark.webp",
+      "name": "spark0816(1) 1",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "116:8683",
+      "x": 90,
+      "y": 1242,
+      "w": 530,
+      "h": 530,
+      "src": "/works/other/other-event.webp",
+      "name": "活动现场",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "116:8682",
+      "x": 644,
+      "y": 1242,
+      "w": 867,
+      "h": 1084,
+      "src": "/works/other/youyou.webp",
+      "name": "悠游之夏-终版-0525 1",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "116:8681",
+      "x": 90,
+      "y": 1796,
+      "w": 530,
+      "h": 530,
+      "src": "/works/other/other-exhibition.webp",
+      "name": "毕业展效果图 1",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "shared-footer",
+      "x": 1,
+      "y": 2458,
+      "w": 1598,
+      "h": 315,
+      "src": "",
+      "name": "foot",
+      "tag": "instance"
+    }
+  ]
+}

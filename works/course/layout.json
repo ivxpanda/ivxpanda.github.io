@@ -1,0 +1,309 @@
+{
+  "slug": "course",
+  "popupId": "90:4643",
+  "width": 1600,
+  "height": 9516,
+  "contentTop": 0,
+  "nodes": [
+    {
+      "id": "90:4650",
+      "x": 1,
+      "y": 66,
+      "w": 1598,
+      "h": 201,
+      "src": "",
+      "name": "Header",
+      "tag": "frame"
+    },
+    {
+      "id": "99:4824",
+      "x": 0,
+      "y": 267,
+      "w": 1600,
+      "h": 892,
+      "src": "",
+      "name": "Rectangle",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "99:4825",
+      "x": 0,
+      "y": 1159,
+      "w": 1600,
+      "h": 70,
+      "src": "",
+      "name": "空白占位",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "99:4826",
+      "x": 142.5,
+      "y": 1229,
+      "w": 1315,
+      "h": 154,
+      "src": "",
+      "name": "文字介绍",
+      "tag": "instance"
+    },
+    {
+      "id": "99:4827",
+      "x": 0,
+      "y": 1383,
+      "w": 1600,
+      "h": 40,
+      "src": "",
+      "name": "空白占位",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "99:4926",
+      "x": 210,
+      "y": 1403,
+      "w": 1180,
+      "h": 262,
+      "src": "/works/course/99_4926.webp",
+      "name": "详情介绍",
+      "tag": "frame"
+    },
+    {
+      "id": "99:4866",
+      "x": 0,
+      "y": 1685,
+      "w": 1600,
+      "h": 40,
+      "src": "",
+      "name": "空白占位",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "99:4828",
+      "x": 142.5,
+      "y": 1725,
+      "w": 1315,
+      "h": 154,
+      "src": "",
+      "name": "文字介绍",
+      "tag": "instance"
+    },
+    {
+      "id": "99:4829",
+      "x": -1,
+      "y": 1879,
+      "w": 1602,
+      "h": 772,
+      "src": "/works/course/99_4829.webp",
+      "name": "公开课效果2 1",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "99:4784",
+      "x": 0,
+      "y": 2651,
+      "w": 1600,
+      "h": 892,
+      "src": "/works/course/99_4784.webp",
+      "name": "Rectangle",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "99:4785",
+      "x": 0,
+      "y": 3543,
+      "w": 1600,
+      "h": 70,
+      "src": "",
+      "name": "空白占位",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "99:4786",
+      "x": 142.5,
+      "y": 3613,
+      "w": 1315,
+      "h": 154,
+      "src": "",
+      "name": "文字介绍",
+      "tag": "instance"
+    },
+    {
+      "id": "99:4902",
+      "x": 0,
+      "y": 3767,
+      "w": 1600,
+      "h": 40,
+      "src": "",
+      "name": "空白占位",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "99:4876",
+      "x": 209,
+      "y": 3787,
+      "w": 1182,
+      "h": 263,
+      "src": "/works/course/99_4876.webp",
+      "name": "详情介绍",
+      "tag": "frame"
+    },
+    {
+      "id": "99:4787",
+      "x": 0,
+      "y": 4070,
+      "w": 1600,
+      "h": 40,
+      "src": "",
+      "name": "空白占位",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "99:4788",
+      "x": 142.5,
+      "y": 4110,
+      "w": 1315,
+      "h": 154,
+      "src": "",
+      "name": "文字介绍",
+      "tag": "instance"
+    },
+    {
+      "id": "99:4789",
+      "x": -1,
+      "y": 4264,
+      "w": 1602,
+      "h": 772,
+      "src": "/works/course/99_4789.webp",
+      "name": "公开课效果2 1",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "99:4726",
+      "x": 0,
+      "y": 5036,
+      "w": 1600,
+      "h": 892,
+      "src": "/works/course/99_4726.webp",
+      "name": "Rectangle",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "99:4728",
+      "x": 0,
+      "y": 5928,
+      "w": 1600,
+      "h": 70,
+      "src": "",
+      "name": "空白占位",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "99:4738",
+      "x": 142.5,
+      "y": 5998,
+      "w": 1315,
+      "h": 154,
+      "src": "",
+      "name": "文字介绍",
+      "tag": "symbol"
+    },
+    {
+      "id": "99:4737",
+      "x": 0,
+      "y": 6152,
+      "w": 1600,
+      "h": 40,
+      "src": "",
+      "name": "空白占位",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "99:4739",
+      "x": 142.5,
+      "y": 6192,
+      "w": 1315,
+      "h": 154,
+      "src": "",
+      "name": "文字介绍",
+      "tag": "instance"
+    },
+    {
+      "id": "99:4777",
+      "x": -1,
+      "y": 6346,
+      "w": 1602,
+      "h": 772,
+      "src": "/works/course/99_4777.webp",
+      "name": "公开课效果2 1",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "99:4804",
+      "x": 0,
+      "y": 7118,
+      "w": 1600,
+      "h": 892,
+      "src": "/works/course/99_4804.webp",
+      "name": "Rectangle",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "99:4805",
+      "x": 0,
+      "y": 8010,
+      "w": 1600,
+      "h": 70,
+      "src": "",
+      "name": "空白占位",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "99:4806",
+      "x": 142.5,
+      "y": 8080,
+      "w": 1315,
+      "h": 154,
+      "src": "",
+      "name": "文字介绍",
+      "tag": "instance"
+    },
+    {
+      "id": "99:4807",
+      "x": 0,
+      "y": 8234,
+      "w": 1600,
+      "h": 40,
+      "src": "",
+      "name": "空白占位",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "99:4808",
+      "x": 142.5,
+      "y": 8274,
+      "w": 1315,
+      "h": 154,
+      "src": "",
+      "name": "文字介绍",
+      "tag": "instance"
+    },
+    {
+      "id": "99:4809",
+      "x": -1,
+      "y": 8428,
+      "w": 1602,
+      "h": 772,
+      "src": "/works/course/99_4809.webp",
+      "name": "公开课效果2 1",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "102:5102",
+      "x": 1,
+      "y": 9200,
+      "w": 1598,
+      "h": 315,
+      "src": "",
+      "name": "foot",
+      "tag": "instance"
+    }
+  ]
+}

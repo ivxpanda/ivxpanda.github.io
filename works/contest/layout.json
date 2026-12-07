@@ -1,0 +1,199 @@
+{
+  "slug": "contest",
+  "popupId": "82:4380",
+  "width": 1600,
+  "height": 10038,
+  "contentTop": 0,
+  "nodes": [
+    {
+      "id": "82:4387",
+      "x": 1,
+      "y": 66,
+      "w": 1598,
+      "h": 257,
+      "src": "",
+      "name": "Header",
+      "tag": "frame"
+    },
+    {
+      "id": "82:4441",
+      "x": 0,
+      "y": 323,
+      "w": 1600,
+      "h": 900,
+      "src": "",
+      "name": "1横版地铁线下KV 2",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "88:4477",
+      "x": 1.06,
+      "y": 1223,
+      "w": 1597.89,
+      "h": 823,
+      "src": "/works/contest/88_4477.webp",
+      "name": "Group 8",
+      "tag": "frame"
+    },
+    {
+      "id": "88:4474",
+      "x": 1,
+      "y": 2046,
+      "w": 1598,
+      "h": 579,
+      "src": "/works/contest/88_4474.webp",
+      "name": "WHO09295 1",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "82:4442",
+      "x": 0,
+      "y": 2625,
+      "w": 1600,
+      "h": 551,
+      "src": "/works/contest/82_4442.webp",
+      "name": "bb134bca24f223582a4971f8faf768b0 1",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "90:4489",
+      "x": 3,
+      "y": 3176,
+      "w": 1594,
+      "h": 993,
+      "src": "/works/contest/90_4489.webp",
+      "name": "Group 9",
+      "tag": "frame"
+    },
+    {
+      "id": "102:5132",
+      "x": 3,
+      "y": 4169,
+      "w": 1594,
+      "h": 897,
+      "src": "/works/contest/102_5132.webp",
+      "name": "2022腾讯高校游戏制作创意大赛主kv 1",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "84:4446",
+      "x": 0,
+      "y": 5066,
+      "w": 1600,
+      "h": 40,
+      "src": "",
+      "name": "空白占位",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "102:5133",
+      "x": 142.5,
+      "y": 5126,
+      "w": 1315,
+      "h": 154,
+      "src": "",
+      "name": "文字介绍",
+      "tag": "instance"
+    },
+    {
+      "id": "102:5141",
+      "x": 0,
+      "y": 5280,
+      "w": 1600,
+      "h": 789,
+      "src": "/works/contest/102_5141.webp",
+      "name": "高校游戏创意大赛2022 1",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "102:5145",
+      "x": 3,
+      "y": 6069,
+      "w": 1594,
+      "h": 897,
+      "src": "/works/contest/102_5145.webp",
+      "name": "2022腾讯高校游戏制作创意大赛主kv 1",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "102:5146",
+      "x": 0,
+      "y": 6966,
+      "w": 1600,
+      "h": 40,
+      "src": "",
+      "name": "空白占位",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "102:5147",
+      "x": 142.5,
+      "y": 7026,
+      "w": 1315,
+      "h": 154,
+      "src": "",
+      "name": "文字介绍",
+      "tag": "instance"
+    },
+    {
+      "id": "102:5148",
+      "x": 0,
+      "y": 7180,
+      "w": 1600,
+      "h": 789,
+      "src": "/works/contest/102_5148.webp",
+      "name": "高校游戏创意大赛2022 1",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "102:5157",
+      "x": 4.25,
+      "y": 7969,
+      "w": 1594,
+      "h": 897,
+      "src": "/works/contest/102_5157.webp",
+      "name": "2022腾讯高校游戏制作创意大赛主kv 1",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "102:5158",
+      "x": 1.25,
+      "y": 8866,
+      "w": 1600,
+      "h": 40,
+      "src": "",
+      "name": "空白占位",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "102:5159",
+      "x": 143.75,
+      "y": 8926,
+      "w": 1315,
+      "h": 154,
+      "src": "",
+      "name": "文字介绍",
+      "tag": "instance"
+    },
+    {
+      "id": "102:5160",
+      "x": -1.25,
+      "y": 9085,
+      "w": 1600,
+      "h": 637,
+      "src": "/works/contest/102_5160.webp",
+      "name": "高校游戏创意大赛2022 1",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "102:5060",
+      "x": 1,
+      "y": 9722,
+      "w": 1598,
+      "h": 315,
+      "src": "",
+      "name": "foot",
+      "tag": "instance"
+    }
+  ]
+}

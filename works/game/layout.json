@@ -1,0 +1,59 @@
+{
+  "slug": "game",
+  "popupId": "113:8428",
+  "width": 1600,
+  "height": 3301,
+  "contentTop": 0,
+  "nodes": [
+    {
+      "id": "113:8435",
+      "x": 1,
+      "y": 66,
+      "w": 1598,
+      "h": 257,
+      "src": "",
+      "name": "Header",
+      "tag": "frame"
+    },
+    {
+      "id": "113:8532",
+      "x": 1,
+      "y": 2068,
+      "w": 1599,
+      "h": 900,
+      "src": "/works/game/113_8532.webp",
+      "name": "G3 1",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "113:8531",
+      "x": 1,
+      "y": 1169,
+      "w": 1599,
+      "h": 899,
+      "src": "/works/game/113_8531.webp",
+      "name": "G2 1",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "113:8530",
+      "x": 1,
+      "y": 270,
+      "w": 1599,
+      "h": 899,
+      "src": "/works/game/113_8530.webp",
+      "name": "G1 1",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "113:8469",
+      "x": 1,
+      "y": 2986,
+      "w": 1598,
+      "h": 315,
+      "src": "",
+      "name": "foot",
+      "tag": "instance"
+    }
+  ]
+}

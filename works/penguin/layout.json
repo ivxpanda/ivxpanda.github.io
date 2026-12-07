@@ -1,0 +1,49 @@
+{
+  "slug": "penguin",
+  "popupId": "102:5945",
+  "width": 1600,
+  "height": 2546,
+  "contentTop": 0,
+  "nodes": [
+    {
+      "id": "102:5952",
+      "x": 1,
+      "y": 66,
+      "w": 1598,
+      "h": 201,
+      "src": "",
+      "name": "Header",
+      "tag": "frame"
+    },
+    {
+      "id": "102:5958",
+      "x": 0,
+      "y": 267,
+      "w": 1600,
+      "h": 892,
+      "src": "/works/penguin/102_5958.webp",
+      "name": "Dr.Penguin 蘑菇森林主视觉",
+      "tag": "rectangle"
+    },
+    {
+      "id": "102:6129",
+      "x": 0,
+      "y": 1159,
+      "w": 1600,
+      "h": 1072,
+      "src": "",
+      "name": "Group 16",
+      "tag": "frame"
+    },
+    {
+      "id": "102:6037",
+      "x": 1,
+      "y": 2231,
+      "w": 1598,
+      "h": 315,
+      "src": "",
+      "name": "foot",
+      "tag": "instance"
+    }
+  ]
+}

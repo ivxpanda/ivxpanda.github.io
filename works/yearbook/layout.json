@@ -1,0 +1,129 @@
+{
+  "slug": "yearbook",
+  "popupId": "90:4495",
+  "width": 1600,
+  "height": 3394,
+  "contentTop": 0,
+  "nodes": [
+    {
+      "id": "90:4502",
+      "x": 1,
+      "y": 66,
+      "w": 1598,
+      "h": 201,
+      "src": "",
+      "name": "Header",
+      "tag": "frame"
+    },
+    {
+      "id": "90:4567",
+      "x": 1,
+      "y": 267,
+      "w": 1598,
+      "h": 892,
+      "src": "",
+      "name": "资源 7@2x 1",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "102:4960",
+      "x": 0,
+      "y": 1159,
+      "w": 1600,
+      "h": 1906,
+      "src": "",
+      "name": "Rectangle 47",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "102:5016",
+      "x": 195.68,
+      "y": 1638,
+      "w": 387.41,
+      "h": 217.63,
+      "src": "/works/yearbook/102_5016.webp",
+      "name": "Rectangle",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "102:5017",
+      "x": 611.83,
+      "y": 1638,
+      "w": 388.31,
+      "h": 217.63,
+      "src": "/works/yearbook/102_5017.webp",
+      "name": "Rectangle",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "102:5018",
+      "x": 1028.2,
+      "y": 1638,
+      "w": 388.77,
+      "h": 218.99,
+      "src": "/works/yearbook/102_5018.webp",
+      "name": "Rectangle",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "102:5019",
+      "x": 129.81,
+      "y": 2537.04,
+      "w": 674.68,
+      "h": 412.4,
+      "src": "/works/yearbook/102_5019.webp",
+      "name": "Clip path group",
+      "tag": "frame"
+    },
+    {
+      "id": "102:5024",
+      "x": 768.46,
+      "y": 2566.02,
+      "w": 674.68,
+      "h": 398.98,
+      "src": "/works/yearbook/102_5024.webp",
+      "name": "Clip path group",
+      "tag": "frame"
+    },
+    {
+      "id": "102:4999",
+      "x": 195.59,
+      "y": 1868,
+      "w": 1217.81,
+      "h": 1097,
+      "src": "/works/yearbook/102_4999.webp",
+      "name": "图层 1",
+      "tag": "frame"
+    },
+    {
+      "id": "102:4952",
+      "x": 139.5,
+      "y": 1484,
+      "w": 1315,
+      "h": 154,
+      "src": "",
+      "name": "文字介绍",
+      "tag": "instance"
+    },
+    {
+      "id": "102:5905",
+      "x": 139.5,
+      "y": 1248,
+      "w": 1315,
+      "h": 154,
+      "src": "",
+      "name": "Group 13",
+      "tag": "frame"
+    },
+    {
+      "id": "102:5036",
+      "x": 1,
+      "y": 3065,
+      "w": 1598,
+      "h": 328,
+      "src": "",
+      "name": "foot",
+      "tag": "symbol"
+    }
+  ]
+}

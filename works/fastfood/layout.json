@@ -1,0 +1,39 @@
+{
+  "slug": "fastfood",
+  "popupId": "116:8736",
+  "width": 1600,
+  "height": 1593,
+  "contentTop": 0,
+  "nodes": [
+    {
+      "id": "116:8743",
+      "x": 1,
+      "y": 66,
+      "w": 1598,
+      "h": 257,
+      "src": "/works/fastfood/116_8743.webp",
+      "name": "Header",
+      "tag": "frame"
+    },
+    {
+      "id": "116:8748",
+      "x": -225,
+      "y": 263,
+      "w": 2285,
+      "h": 976,
+      "src": "/works/fastfood/116_8748.webp",
+      "name": "1",
+      "tag": "frame"
+    },
+    {
+      "id": "116:8757",
+      "x": 1,
+      "y": 1278,
+      "w": 1598,
+      "h": 315,
+      "src": "/works/fastfood/116_8757.webp",
+      "name": "foot",
+      "tag": "instance"
+    }
+  ]
+}
