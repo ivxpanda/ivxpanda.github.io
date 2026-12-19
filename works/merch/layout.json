@@ -1,0 +1,669 @@
+{
+  "slug": "merch",
+  "popupId": "1:1418",
+  "width": 1600,
+  "height": 22627,
+  "contentTop": 0,
+  "nodes": [
+    {
+      "id": "fig:merch-background",
+      "x": 0,
+      "y": 267,
+      "w": 1600,
+      "h": 22045,
+      "src": "",
+      "name": "黑色背景",
+      "tag": "frame"
+    },
+    {
+      "id": "fig:merch-light",
+      "x": 0,
+      "y": 5238,
+      "w": 1600,
+      "h": 17074,
+      "src": "",
+      "name": "白色背景",
+      "tag": "frame"
+    },
+    {
+      "id": "fig:merch-header",
+      "x": 1,
+      "y": 66,
+      "w": 1598,
+      "h": 201,
+      "src": "",
+      "name": "Header",
+      "tag": "frame"
+    },
+    {
+      "id": "fig:merch-1433",
+      "x": -1,
+      "y": 635,
+      "w": 1600,
+      "h": 892,
+      "src": "/works/merch/1433.webp",
+      "name": "Rectangle",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1434",
+      "x": -1,
+      "y": 1527,
+      "w": 1600,
+      "h": 892,
+      "src": "/works/merch/1434.webp",
+      "name": "Rectangle",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1435",
+      "x": -1,
+      "y": 2419,
+      "w": 1600,
+      "h": 892,
+      "src": "/works/merch/1435.webp",
+      "name": "Rectangle",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1436",
+      "x": -1,
+      "y": 3311,
+      "w": 1600,
+      "h": 892,
+      "src": "/works/merch/1436.webp",
+      "name": "Rectangle",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1437",
+      "x": 767,
+      "y": 4203,
+      "w": 64,
+      "h": 30,
+      "src": "",
+      "name": "黑金版本",
+      "tag": "text"
+    },
+    {
+      "id": "fig:merch-1438",
+      "x": -1,
+      "y": 4233,
+      "w": 1600,
+      "h": 892,
+      "src": "/works/merch/1438.webp",
+      "name": "Rectangle",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1439",
+      "x": 767,
+      "y": 5125,
+      "w": 64,
+      "h": 30,
+      "src": "",
+      "name": "白金版本",
+      "tag": "text"
+    },
+    {
+      "id": "fig:merch-1441",
+      "x": 139,
+      "y": 374,
+      "w": 1320,
+      "h": 154,
+      "src": "",
+      "name": "文字介绍",
+      "tag": "instance"
+    },
+    {
+      "id": "fig:merch-1446",
+      "x": 140,
+      "y": 5355,
+      "w": 1320,
+      "h": 154,
+      "src": "",
+      "name": "文字介绍",
+      "tag": "instance"
+    },
+    {
+      "id": "fig:merch-1447",
+      "x": -1,
+      "y": 5564,
+      "w": 1601,
+      "h": 881,
+      "src": "/works/merch/1447.webp",
+      "name": "Rectangle",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1448",
+      "x": -1,
+      "y": 6445,
+      "w": 1601,
+      "h": 881,
+      "src": "/works/merch/1448.webp",
+      "name": "Rectangle",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1450",
+      "x": -1,
+      "y": 9545,
+      "w": 1602,
+      "h": 582,
+      "src": "/works/merch/1450.webp",
+      "name": "资源 11 1",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1451",
+      "x": 852,
+      "y": 8988,
+      "w": 633,
+      "h": 465,
+      "src": "/works/merch/1451.webp",
+      "name": "资源 10 2",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1452",
+      "x": 170,
+      "y": 8978,
+      "w": 571,
+      "h": 475,
+      "src": "/works/merch/1452.webp",
+      "name": "资源 9 1",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1453",
+      "x": 112,
+      "y": 8298,
+      "w": 1373,
+      "h": 550,
+      "src": "/works/merch/1453.webp",
+      "name": "资源 8 1",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1454",
+      "x": 524,
+      "y": 7451,
+      "w": 314,
+      "h": 705,
+      "src": "/works/merch/1454.webp",
+      "name": "资源 6 1",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1455",
+      "x": 170,
+      "y": 7451,
+      "w": 314,
+      "h": 705,
+      "src": "/works/merch/1455.webp",
+      "name": "资源 5 1",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1456",
+      "x": 999,
+      "y": 7836,
+      "w": 550,
+      "h": 320,
+      "src": "/works/merch/1456.webp",
+      "name": "资源 7 1",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1457",
+      "x": 1023,
+      "y": 7668,
+      "w": 360,
+      "h": 120,
+      "src": "",
+      "name": "品名：亚克力钥匙扣\n材质：PMMA\n尺寸：90x36（mm）",
+      "tag": "text"
+    },
+    {
+      "id": "fig:merch-1458",
+      "x": 972,
+      "y": 7471,
+      "w": 396,
+      "h": 121,
+      "src": "/works/merch/1458.webp",
+      "name": "资源 2 1",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1459",
+      "x": 960,
+      "y": 10124,
+      "w": 641,
+      "h": 529,
+      "src": "/works/merch/1459.webp",
+      "name": "image 9",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1460",
+      "x": -1,
+      "y": 10124,
+      "w": 962,
+      "h": 529,
+      "src": "/works/merch/1460.webp",
+      "name": "Rectangle",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1463",
+      "x": 140,
+      "y": 10746,
+      "w": 1320,
+      "h": 154,
+      "src": "",
+      "name": "文字介绍",
+      "tag": "instance"
+    },
+    {
+      "id": "fig:merch-1464",
+      "x": 754,
+      "y": 13609,
+      "w": 1157,
+      "h": 867,
+      "src": "/works/merch/1464.webp",
+      "name": "桌面磁铁夹 1",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1465",
+      "x": -1,
+      "y": 13609,
+      "w": 802,
+      "h": 867,
+      "src": "/works/merch/1465.webp",
+      "name": "offer鹅鼠标垫 1",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1466",
+      "x": 801,
+      "y": 14541,
+      "w": 801,
+      "h": 553,
+      "src": "/works/merch/1466.webp",
+      "name": "4 1",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1467",
+      "x": 801,
+      "y": 15094,
+      "w": 799,
+      "h": 516,
+      "src": "/works/merch/1467.webp",
+      "name": "4_副本 1",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1468",
+      "x": -1,
+      "y": 14541,
+      "w": 802,
+      "h": 1069,
+      "src": "/works/merch/1468.webp",
+      "name": "1 10",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1469",
+      "x": -1,
+      "y": 10969,
+      "w": 1602,
+      "h": 881,
+      "src": "/works/merch/1469.webp",
+      "name": "offer鹅-手举 1",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1470",
+      "x": 620,
+      "y": 11850,
+      "w": 360,
+      "h": 40,
+      "src": "",
+      "name": "offer鹅限量吊卡",
+      "tag": "text"
+    },
+    {
+      "id": "fig:merch-1471",
+      "x": 620,
+      "y": 12711,
+      "w": 360,
+      "h": 40,
+      "src": "",
+      "name": "定制文化衫及明星上身图",
+      "tag": "text"
+    },
+    {
+      "id": "fig:merch-1472",
+      "x": 620,
+      "y": 15610,
+      "w": 360,
+      "h": 40,
+      "src": "",
+      "name": "面试官马甲",
+      "tag": "text"
+    },
+    {
+      "id": "fig:merch-1474",
+      "x": 533,
+      "y": 11906,
+      "w": 534,
+      "h": 801,
+      "src": "/works/merch/1474.webp",
+      "name": "袋子 1",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1475",
+      "x": 534,
+      "y": 12755,
+      "w": 534,
+      "h": 801,
+      "src": "/works/merch/1475.webp",
+      "name": "帽子2 1",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1476",
+      "x": 1067,
+      "y": 11906,
+      "w": 534,
+      "h": 801,
+      "src": "/works/merch/1476.webp",
+      "name": "帽子黑色 1",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1477",
+      "x": -1,
+      "y": 11906,
+      "w": 534,
+      "h": 801,
+      "src": "/works/merch/1477.webp",
+      "name": "衣服 1",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1478",
+      "x": 1,
+      "y": 12755,
+      "w": 534,
+      "h": 801,
+      "src": "/works/merch/1478.webp",
+      "name": "袋子 2",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1479",
+      "x": 1067,
+      "y": 12755,
+      "w": 534,
+      "h": 801,
+      "src": "/works/merch/1479.webp",
+      "name": "帽子黑色 2",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1482",
+      "x": 140,
+      "y": 15836,
+      "w": 1320,
+      "h": 154,
+      "src": "",
+      "name": "文字介绍",
+      "tag": "instance"
+    },
+    {
+      "id": "fig:merch-1484",
+      "x": 703,
+      "y": 16061,
+      "w": 899,
+      "h": 899,
+      "src": "/works/merch/1484.webp",
+      "name": "桌面磁铁夹 1",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1485",
+      "x": 1,
+      "y": 16061,
+      "w": 709,
+      "h": 899,
+      "src": "/works/merch/1485.webp",
+      "name": "offer鹅鼠标垫 1",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1486",
+      "x": 620,
+      "y": 16960,
+      "w": 360,
+      "h": 40,
+      "src": "",
+      "name": "鹅博士盲盒-磁吸配件版",
+      "tag": "text"
+    },
+    {
+      "id": "fig:merch-1487",
+      "x": 620,
+      "y": 18015,
+      "w": 360,
+      "h": 40,
+      "src": "",
+      "name": "学堂八周年-银色系列",
+      "tag": "text"
+    },
+    {
+      "id": "fig:merch-1488",
+      "x": 620,
+      "y": 18996,
+      "w": 360,
+      "h": 40,
+      "src": "",
+      "name": "学堂八周年-系列徽章",
+      "tag": "text"
+    },
+    {
+      "id": "fig:merch-1489",
+      "x": 620,
+      "y": 20628,
+      "w": 360,
+      "h": 40,
+      "src": "",
+      "name": "学堂五周年-系列周边",
+      "tag": "text"
+    },
+    {
+      "id": "fig:merch-1490",
+      "x": 620,
+      "y": 21479,
+      "w": 360,
+      "h": 40,
+      "src": "",
+      "name": "学堂&清华IMDT-定制礼盒",
+      "tag": "text"
+    },
+    {
+      "id": "fig:merch-1491",
+      "x": 619,
+      "y": 19845,
+      "w": 360,
+      "h": 40,
+      "src": "",
+      "name": "五周年定制礼品组合",
+      "tag": "text"
+    },
+    {
+      "id": "fig:merch-1494",
+      "x": -1,
+      "y": 18055,
+      "w": 466,
+      "h": 314,
+      "src": "/works/merch/1494.webp",
+      "name": "Rectangle 75",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1495",
+      "x": 465,
+      "y": 18369,
+      "w": 464,
+      "h": 313,
+      "src": "/works/merch/1495.webp",
+      "name": "Rectangle 78",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1496",
+      "x": 465,
+      "y": 18055,
+      "w": 464,
+      "h": 314,
+      "src": "/works/merch/1496.webp",
+      "name": "Rectangle 76",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1497",
+      "x": -1,
+      "y": 18369,
+      "w": 466,
+      "h": 313,
+      "src": "/works/merch/1497.webp",
+      "name": "Rectangle 79",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1498",
+      "x": -1,
+      "y": 18682,
+      "w": 466,
+      "h": 314,
+      "src": "/works/merch/1498.webp",
+      "name": "Rectangle 77",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1499",
+      "x": 465,
+      "y": 18682,
+      "w": 464,
+      "h": 314,
+      "src": "/works/merch/1499.webp",
+      "name": "Rectangle 80",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1500",
+      "x": 927,
+      "y": 18055,
+      "w": 673,
+      "h": 941,
+      "src": "/works/merch/1500.webp",
+      "name": "Rectangle 81",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1501",
+      "x": 3,
+      "y": 17000,
+      "w": 798,
+      "h": 1011,
+      "src": "/works/merch/1501.webp",
+      "name": "袋子 2",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1502",
+      "x": 802,
+      "y": 17001,
+      "w": 798,
+      "h": 1010,
+      "src": "/works/merch/1502.webp",
+      "name": "袋子 3",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1503",
+      "x": -1,
+      "y": 21513,
+      "w": 800,
+      "h": 799,
+      "src": "/works/merch/1503.webp",
+      "name": "Rectangle 87",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1504",
+      "x": 799,
+      "y": 21513,
+      "w": 800,
+      "h": 799,
+      "src": "/works/merch/1504.webp",
+      "name": "Rectangle 85",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1505",
+      "x": 0,
+      "y": 19034,
+      "w": 1600,
+      "h": 811,
+      "src": "/works/merch/1505.webp",
+      "name": "Rectangle 84",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1506",
+      "x": 0,
+      "y": 20668,
+      "w": 1600,
+      "h": 811,
+      "src": "/works/merch/1506.webp",
+      "name": "Rectangle 88",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1507",
+      "x": 0,
+      "y": 19845,
+      "w": 801,
+      "h": 785,
+      "src": "/works/merch/1507.webp",
+      "name": "桌面垫2 1",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-1508",
+      "x": 801,
+      "y": 19845,
+      "w": 800,
+      "h": 785,
+      "src": "/works/merch/1508.webp",
+      "name": "桌面垫2 2",
+      "tag": "rounded-rectangle"
+    },
+    {
+      "id": "fig:merch-footer",
+      "x": 1,
+      "y": 22312,
+      "w": 1598,
+      "h": 315,
+      "src": "",
+      "name": "foot",
+      "tag": "instance"
+    }
+  ]
+}

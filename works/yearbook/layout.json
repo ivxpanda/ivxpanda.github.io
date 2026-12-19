@@ -2,128 +2,25 @@
   "slug": "yearbook",
   "popupId": "90:4495",
   "width": 1600,
-  "height": 3394,
+  "height": 4274,
   "contentTop": 0,
   "nodes": [
-    {
-      "id": "90:4502",
-      "x": 1,
-      "y": 66,
-      "w": 1598,
-      "h": 201,
-      "src": "",
-      "name": "Header",
-      "tag": "frame"
-    },
-    {
-      "id": "90:4567",
-      "x": 1,
-      "y": 267,
-      "w": 1598,
-      "h": 892,
-      "src": "",
-      "name": "视频",
-      "tag": "rounded-rectangle"
-    },
-    {
-      "id": "102:4960",
-      "x": 0,
-      "y": 1159,
-      "w": 1600,
-      "h": 1906,
-      "src": "",
-      "name": "Rectangle 47",
-      "tag": "rounded-rectangle"
-    },
-    {
-      "id": "102:5016",
-      "x": 195.68,
-      "y": 1638,
-      "w": 387.41,
-      "h": 217.63,
-      "src": "/works/yearbook/102_5016.webp",
-      "name": "Rectangle",
-      "tag": "rounded-rectangle"
-    },
-    {
-      "id": "102:5017",
-      "x": 611.83,
-      "y": 1638,
-      "w": 388.31,
-      "h": 217.63,
-      "src": "/works/yearbook/102_5017.webp",
-      "name": "Rectangle",
-      "tag": "rounded-rectangle"
-    },
-    {
-      "id": "102:5018",
-      "x": 1028.2,
-      "y": 1638,
-      "w": 388.77,
-      "h": 218.99,
-      "src": "/works/yearbook/102_5018.webp",
-      "name": "Rectangle",
-      "tag": "rounded-rectangle"
-    },
-    {
-      "id": "102:5019",
-      "x": 129.81,
-      "y": 2537.04,
-      "w": 674.68,
-      "h": 412.4,
-      "src": "/works/yearbook/102_5019.webp",
-      "name": "Clip path group",
-      "tag": "frame"
-    },
-    {
-      "id": "102:5024",
-      "x": 768.46,
-      "y": 2566.02,
-      "w": 674.68,
-      "h": 398.98,
-      "src": "/works/yearbook/102_5024.webp",
-      "name": "Clip path group",
-      "tag": "frame"
-    },
-    {
-      "id": "102:4999",
-      "x": 195.59,
-      "y": 1868,
-      "w": 1217.81,
-      "h": 1097,
-      "src": "/works/yearbook/102_4999.webp",
-      "name": "图层 1",
-      "tag": "frame"
-    },
-    {
-      "id": "102:4952",
-      "x": 139.5,
-      "y": 1484,
-      "w": 1315,
-      "h": 154,
-      "src": "",
-      "name": "文字介绍",
-      "tag": "instance"
-    },
-    {
-      "id": "102:5905",
-      "x": 139.5,
-      "y": 1248,
-      "w": 1315,
-      "h": 154,
-      "src": "",
-      "name": "Group 13",
-      "tag": "frame"
-    },
-    {
-      "id": "102:5036",
-      "x": 1,
-      "y": 3065,
-      "w": 1598,
-      "h": 328,
-      "src": "",
-      "name": "foot",
-      "tag": "symbol"
-    }
+    { "id": "90:4502", "x": 1, "y": 66, "w": 1598, "h": 201, "src": "", "name": "Header", "tag": "frame" },
+    { "id": "90:4567", "x": 1, "y": 267, "w": 1598, "h": 892, "src": "", "name": "视频", "tag": "rounded-rectangle" },
+    { "id": "102:4960", "x": 0, "y": 1159, "w": 1600, "h": 2786, "src": "", "name": "Rectangle 47", "tag": "rounded-rectangle" },
+    { "id": "102:5905", "x": 140, "y": 1248, "w": 1315, "h": 154, "src": "", "name": "Group 13", "tag": "frame" },
+    { "id": "102:4952", "x": 140, "y": 1484, "w": 1315, "h": 154, "src": "", "name": "文字介绍", "tag": "instance" },
+    { "id": "102:5016", "x": 215, "y": 1638, "w": 387, "h": 218, "src": "/works/yearbook/102_5016.webp", "name": "视频分镜一", "tag": "rounded-rectangle" },
+    { "id": "102:5017", "x": 631, "y": 1638, "w": 388, "h": 218, "src": "/works/yearbook/102_5017.webp", "name": "视频分镜二", "tag": "rounded-rectangle" },
+    { "id": "102:5018", "x": 1048, "y": 1638, "w": 389, "h": 219, "src": "/works/yearbook/102_5018.webp", "name": "视频分镜三", "tag": "rounded-rectangle" },
+    { "id": "fig:trophy-1068", "x": 195, "y": 1932, "w": 302, "h": 436, "src": "/works/yearbook/masked-trophy-front.webp", "name": "玩法设计奖奖杯正面", "tag": "rounded-rectangle" },
+    { "id": "fig:trophy-1073", "x": 511, "y": 1932, "w": 301, "h": 437, "src": "/works/yearbook/masked-trophy-side.webp", "name": "玩法设计奖奖杯侧面", "tag": "rounded-rectangle" },
+    { "id": "fig:trophy-1078", "x": 827, "y": 1932, "w": 301, "h": 437, "src": "/works/yearbook/masked-trophy-display.webp", "name": "玩法设计奖奖杯展示", "tag": "rounded-rectangle" },
+    { "id": "fig:trophy-1084", "x": 1142, "y": 1932, "w": 301, "h": 437, "src": "/works/yearbook/masked-trophy-character.webp", "name": "玩法设计奖奖杯角色造型", "tag": "rounded-rectangle" },
+    { "id": "102:5019", "x": 149, "y": 2432, "w": 675, "h": 412, "src": "/works/yearbook/masked-book-front.webp", "name": "年鉴立体书封面与封底", "tag": "frame" },
+    { "id": "102:5024", "x": 788, "y": 2461, "w": 675, "h": 399, "src": "/works/yearbook/masked-book-back.webp", "name": "年鉴立体书内页", "tag": "frame" },
+    { "id": "fig:yearbook-intro-3", "x": 140, "y": 2985, "w": 1315, "h": 154, "src": "", "name": "文字介绍", "tag": "instance" },
+    { "id": "fig:yearbook-ending", "x": 166, "y": 3143, "w": 1268, "h": 708, "src": "/assets/92ed04053523d60600d3e0b38e2b94e742c99b12.webp", "name": "年鉴视觉延展", "tag": "rounded-rectangle" },
+    { "id": "102:5036", "x": 1, "y": 3945, "w": 1598, "h": 328, "src": "", "name": "foot", "tag": "symbol" }
   ]
 }
