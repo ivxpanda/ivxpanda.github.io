@@ -9,12 +9,10 @@
 a:I[16868,["$3","$4","$7","$8","$9"],"default"]
 b:I[37457,["$3","$4"],"default"]
 :HL["/_next/static/chunks/0-qnf3vwvd6rv.css","style"]
-:HL["/_next/static/chunks/2wbflve2o3cxx.css","style"]
-2:T5bc,(() => {
+:HL["/_next/static/chunks/2q3-dynyqexp_.css","style"]
+2:T49d,(() => {
   const root = document.documentElement;
   if (location.pathname !== "/" || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  const video = document.getElementById("opening-video");
-  if (!video) return;
   root.classList.add("site-loading");
   const minimumEnd = performance.now() + 1000;
   let readyTimer;
@@ -38,43 +36,33 @@ b:I[37457,["$3","$4"],"default"]
     window.removeEventListener("portfolio:hero-mounted", onHeroMounted);
     root.classList.remove("site-loading");
     window.dispatchEvent(new Event("portfolio:opening-ready"));
-    window.setTimeout(() => {
-      video.pause();
-      video.removeAttribute("src");
-      video.load();
-    }, 320);
   }
   window.addEventListener("portfolio:hero-mounted", onHeroMounted, { once: true });
-  video.muted = true;
-  video.src = video.dataset.src;
-  video.play().catch(() => {});
-})();f:X
-10:[["children",{"s":"__PAGE__","h":160,"d":{"r":"$L11","p":"$@12","v":null,"s":"$f"}}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0-qnf3vwvd6rv.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/2wbflve2o3cxx.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3ii9alyavzaot.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2xu3ihve17f60.js","async":true}]],["$","html",null,{"lang":"zh-CN","suppressHydrationWarning":true,"className":"jQx8aW_variable _50bKCW_variable oNYNXq_variable h-full antialiased","children":["$","body",null,{"className":"flex min-h-full flex-col bg-ink text-paper","children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('js-anim')"}}],["$","div",null,{"className":"opening-loader","aria-hidden":"true","children":["$","div",null,{"className":"opening-loader-stage","children":[["$","video",null,{"id":"opening-video","data-src":"/assets/opening-loading.mp4","poster":"/assets/opening-loading.webp","width":544,"height":544,"preload":"none","muted":true,"playsInline":true,"loop":true,"disablePictureInPicture":true,"suppressHydrationWarning":true}],["$","p",null,{"className":"opening-loader-caption","children":"Almost here!"}]]}]}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$La",null,{"children":["$","$Lb",null,{}]}],"templateStyles":[],"templateScripts":[["$","script","script-0",{"src":"/_next/static/chunks/41q-cfb-du1b6.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/3w69dvv46bg67.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3x2tix2bl77w_.js","async":true}]],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],"$Lc","$Ld"]}]}]],[]]}]}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":"$L13","p":"$@14","v":null,"s":"$f"}},"u":"$@15","b":"cEiz0mIsyYrwx73PfQQco"}
-16:"/_next/static/chunks/2s6034c8nut_5.js"
-17:I[77258,["$3","$4","$16"],"default"]
-18:I[95116,["$3","$4","$16"],"default"]
-19:I[34506,["$3","$4","$16"],"default"]
-1a:I[78062,["$3","$4","$16"],"default"]
-1b:I[97367,["$3","$4"],"OutletBoundary"]
-1c:"$Sreact.suspense"
-1e:"ViewportBoundary"
+})();d:X
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":"$Lf","p":"$@10","v":null,"s":"$d"}}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0-qnf3vwvd6rv.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/2q3-dynyqexp_.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3ii9alyavzaot.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2xu3ihve17f60.js","async":true}]],["$","html",null,{"lang":"zh-CN","suppressHydrationWarning":true,"className":"jQx8aW_variable _50bKCW_variable oNYNXq_variable h-full antialiased","children":["$","body",null,{"className":"flex min-h-full flex-col bg-ink text-paper","children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('js-anim')"}}],["$","div",null,{"className":"opening-loader","aria-hidden":"true","children":["$","div",null,{"className":"opening-loader-stage","children":[["$","div",null,{"className":"opening-runner","children":["$","span",null,{"className":"opening-runner-sprite"}]}],["$","p",null,{"className":"opening-loader-caption","children":"Almost here!"}]]}]}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$La",null,{"children":["$","$Lb",null,{}]}],"templateStyles":[],"templateScripts":[["$","script","script-0",{"src":"/_next/static/chunks/41q-cfb-du1b6.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/3w69dvv46bg67.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3x2tix2bl77w_.js","async":true}]],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]]}]}]]}],"p":"$@c","v":null,"s":"$d"},"c":"$Qe"},"h":{"r":"$L11","p":"$@12","v":null,"s":"$d"}},"u":"$@13","b":"_E1lSRqh18yoBaGhdAm9H"}
+14:"/_next/static/chunks/24-rtm1-j3s6k.js"
+15:I[77258,["$3","$4","$14"],"default"]
+16:I[95116,["$3","$4","$14"],"default"]
+17:I[34506,["$3","$4","$14"],"default"]
+18:I[78062,["$3","$4","$14"],"default"]
+19:I[97367,["$3","$4"],"OutletBoundary"]
+1a:"$Sreact.suspense"
+1c:"ViewportBoundary"
+1d:I[97367,["$3","$4"],"$1c"]
+1e:"MetadataBoundary"
 1f:I[97367,["$3","$4"],"$1e"]
-20:"MetadataBoundary"
-21:I[97367,["$3","$4"],"$20"]
-22:I[27201,["$3","$4"],"IconMark"]
+20:I[27201,["$3","$4"],"IconMark"]
 :HL["/assets/246063ad40e2003316f19a4b32a13e061fcc656f.webp","image"]
 :HL["/assets/adaa007ca9514863bc96144edfe6d978ad7ee3f3.svg","image"]
 :HL["/assets/fa082ae3474b4cd94ef4dd90bc196d4eb6240830.svg","image"]
 :HL["/assets/072e9fc14a91a46bdd818a1a52b9135889cb6fee.svg","image"]
-c:["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}]
-d:["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]
-11:["$","$1","c",{"children":[[["$","$L17",null,{}],["$","$L18",null,{}],["$","$L19",null,{}],["$","$L1a",null,{}],["$","section",null,{"id":"contact","className":"relative overflow-hidden bg-black","children":[["$","img",null,{"src":"/assets/246063ad40e2003316f19a4b32a13e061fcc656f.webp","alt":"赵胜男的联系方式背景插画","className":"absolute inset-0 h-full w-full object-cover object-[72%_35%] lg:object-[50%_38%]"}],["$","div",null,{"className":"pointer-events-none absolute inset-0 bg-gradient-to-r from-black/90 via-black/55 to-transparent"}],["$","div",null,{"className":"relative mx-auto flex min-h-[clamp(360px,26.46vw,508px)] max-w-[1920px] flex-col justify-end px-[5%] pt-14 pb-[clamp(24px,3vw,58px)] text-white","children":["$","div",null,{"className":"flex w-full flex-col gap-[clamp(22px,2.08vw,40px)]","children":[["$","ul",null,{"className":"space-y-[clamp(6px,0.625vw,12px)]","children":[["$","li","13282023032",{"className":"flex min-h-6 items-center gap-[clamp(12px,0.83vw,16px)] text-[clamp(13px,0.83vw,16px)] text-white/90","children":[["$","img",null,{"src":"/assets/adaa007ca9514863bc96144edfe6d978ad7ee3f3.svg","alt":"","className":"size-[18px] shrink-0 object-contain opacity-90"}],["$","span",null,{"children":"13282023032"}]]}],["$","li","bulanhh",{"className":"flex min-h-6 items-center gap-[clamp(12px,0.83vw,16px)] text-[clamp(13px,0.83vw,16px)] text-white/90","children":[["$","img",null,{"src":"/assets/fa082ae3474b4cd94ef4dd90bc196d4eb6240830.svg","alt":"","className":"size-[18px] shrink-0 object-contain opacity-90"}],["$","span",null,{"children":"bulanhh"}]]}],["$","li","951217684@qq.com",{"className":"flex min-h-6 items-center gap-[clamp(12px,0.83vw,16px)] text-[clamp(13px,0.83vw,16px)] text-white/90","children":[["$","img",null,{"src":"/assets/072e9fc14a91a46bdd818a1a52b9135889cb6fee.svg","alt":"","className":"size-[18px] shrink-0 object-contain opacity-90"}],["$","span",null,{"children":"951217684@qq.com"}]]}]]}],["$","div",null,{"children":[["$","p",null,{"className":"font-display text-[clamp(18px,2.1vw,40px)] leading-none","children":"shengnan zhao"}],["$","div",null,{"className":"flex flex-col gap-x-5 gap-y-4 min-[520px]:flex-row min-[520px]:items-baseline min-[520px]:justify-between","children":[["$","p",null,{"className":"font-display text-[clamp(38px,4.2vw,80px)] uppercase leading-[1.05]","children":"Contact me"}],["$","p",null,{"className":"self-end whitespace-nowrap text-[clamp(10px,0.83vw,16px)] uppercase tracking-wide min-[520px]:self-auto","children":"The copyright of ShengNan"}]]}]]}]]}]}]]}]],[["$","script","script-0",{"src":"/_next/static/chunks/2s6034c8nut_5.js","async":true}]],["$","$L1b",null,{"children":["$","$1c",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]]}]
-13:["$","$1","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"SANA赵胜男"}],["$","meta","1",{"name":"description","content":"赵胜男的个人作品集：3D / 平面 / 品牌 / 视频 / UI / 游戏。中国美术学院视觉传达设计专业。"}],["$","link","2",{"rel":"icon","href":"/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L22","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
-1d:null
-15:true
-f:300
-f:C
-14:"$undefined"
+f:["$","$1","c",{"children":[[["$","$L15",null,{}],["$","$L16",null,{}],["$","$L17",null,{}],["$","$L18",null,{}],["$","section",null,{"id":"contact","className":"relative overflow-hidden bg-black","children":[["$","img",null,{"src":"/assets/246063ad40e2003316f19a4b32a13e061fcc656f.webp","alt":"赵胜男的联系方式背景插画","className":"absolute inset-0 h-full w-full object-cover object-[72%_35%] lg:object-[50%_38%]"}],["$","div",null,{"className":"pointer-events-none absolute inset-0 bg-gradient-to-r from-black/90 via-black/55 to-transparent"}],["$","div",null,{"className":"relative mx-auto flex min-h-[clamp(360px,26.46vw,508px)] max-w-[1920px] flex-col justify-end px-[5%] pt-14 pb-[clamp(24px,3vw,58px)] text-white","children":["$","div",null,{"className":"flex w-full flex-col gap-[clamp(22px,2.08vw,40px)]","children":[["$","ul",null,{"className":"space-y-[clamp(6px,0.625vw,12px)]","children":[["$","li","13282023032",{"className":"flex min-h-6 items-center gap-[clamp(12px,0.83vw,16px)] text-[clamp(13px,0.83vw,16px)] text-white/90","children":[["$","img",null,{"src":"/assets/adaa007ca9514863bc96144edfe6d978ad7ee3f3.svg","alt":"","className":"size-[18px] shrink-0 object-contain opacity-90"}],["$","span",null,{"children":"13282023032"}]]}],["$","li","bulanhh",{"className":"flex min-h-6 items-center gap-[clamp(12px,0.83vw,16px)] text-[clamp(13px,0.83vw,16px)] text-white/90","children":[["$","img",null,{"src":"/assets/fa082ae3474b4cd94ef4dd90bc196d4eb6240830.svg","alt":"","className":"size-[18px] shrink-0 object-contain opacity-90"}],["$","span",null,{"children":"bulanhh"}]]}],["$","li","951217684@qq.com",{"className":"flex min-h-6 items-center gap-[clamp(12px,0.83vw,16px)] text-[clamp(13px,0.83vw,16px)] text-white/90","children":[["$","img",null,{"src":"/assets/072e9fc14a91a46bdd818a1a52b9135889cb6fee.svg","alt":"","className":"size-[18px] shrink-0 object-contain opacity-90"}],["$","span",null,{"children":"951217684@qq.com"}]]}]]}],["$","div",null,{"children":[["$","p",null,{"className":"font-display text-[clamp(18px,2.1vw,40px)] leading-none","children":"shengnan zhao"}],["$","div",null,{"className":"flex flex-col gap-x-5 gap-y-4 min-[520px]:flex-row min-[520px]:items-baseline min-[520px]:justify-between","children":[["$","p",null,{"className":"font-display text-[clamp(38px,4.2vw,80px)] uppercase leading-[1.05]","children":"Contact me"}],["$","p",null,{"className":"self-end whitespace-nowrap text-[clamp(10px,0.83vw,16px)] uppercase tracking-wide min-[520px]:self-auto","children":"The copyright of ShengNan"}]]}]]}]]}]}]]}]],[["$","script","script-0",{"src":"/_next/static/chunks/24-rtm1-j3s6k.js","async":true}]],["$","$L19",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1b"}]}]]}]
+11:["$","$1","h",{"children":[null,["$","$L1d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"SANA赵胜男"}],["$","meta","1",{"name":"description","content":"赵胜男的个人作品集：3D / 平面 / 品牌 / 视频 / UI / 游戏。中国美术学院视觉传达设计专业。"}],["$","link","2",{"rel":"icon","href":"/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L20","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+d:300
+1b:null
+13:true
+d:C
+c:"$undefined"
 12:"$undefined"
-e:"$undefined"
+10:"$undefined"
